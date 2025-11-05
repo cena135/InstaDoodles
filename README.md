@@ -21,7 +21,7 @@ It turns pictures into contour art.
 
 ### 1️⃣ Clone the repo
 ```bash
-git clone https://github.com/manitdangal/InstaDoodles.git
+git clone https://github.com/cena135/InstaDoodles.git
 cd InstaDoodles
  
 ---
